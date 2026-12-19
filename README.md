@@ -51,8 +51,8 @@ tests/       automated checks
 ```
 
 ## Documents
-- [Research paper](docs/research_paper.md)
-- [Executive summary](docs/executive_summary.md)
+- [Research paper](Research_Paper_Churn_Analytics.pdf)
+- [Executive summary](Executive_Summary.pdf)
 
 ## Notes
 Surnames are removed from the processed data. The dataset states no currency. Results show associations, not causes.
