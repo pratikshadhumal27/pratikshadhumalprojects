@@ -1,0 +1,10 @@
+segment,chi2,dof,p_value
+NumOfProducts,1503.63,3,0.0
+AgeGroup,1230.96,3,1.41e-266
+Geography,301.26,2,3.83e-66
+IsActiveMember,242.99,1,8.79e-55
+BalanceSegment,165.61,2,1.09e-36
+Gender,112.92,1,2.25e-26
+CreditBand,5.63,2,0.0601
+TenureGroup,2.75,2,0.253
+HasCrCard,0.47,1,0.492

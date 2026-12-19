@@ -1,0 +1,4 @@
+TenureGroup,customers,churned,churn_rate_%,share_of_customers_%,share_of_churners_%,risk_index
+New,2496,528,21.15,24.96,25.92,1.04
+Mid-term,3977,821,20.64,39.77,40.3,1.01
+Long-term,3527,688,19.51,35.27,33.78,0.96

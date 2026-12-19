@@ -1,0 +1,11 @@
+kpi,value
+customers,10000.0
+churned,2037.0
+churn_rate,20.37
+high_value_customers,4799.0
+high_value_churn_rate,25.23
+active_churn_rate,14.27
+inactive_churn_rate,26.85
+engagement_drop_ratio,1.88
+balance_lost,185588094.63
+balance_lost_share,24.26

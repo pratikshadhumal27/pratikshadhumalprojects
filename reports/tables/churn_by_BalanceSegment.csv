@@ -1,0 +1,4 @@
+BalanceSegment,customers,churned,churn_rate_%,share_of_customers_%,share_of_churners_%,risk_index
+Zero-balance,3617,500,13.82,36.17,24.55,0.68
+Low-balance,1584,326,20.58,15.84,16.0,1.01
+High-balance,4799,1211,25.23,47.99,59.45,1.24

@@ -1,0 +1,5 @@
+NumOfProducts,customers,churned,churn_rate_%,share_of_customers_%,share_of_churners_%,risk_index
+1,5084,1409,27.71,50.84,69.17,1.36
+2,4590,348,7.58,45.9,17.08,0.37
+3,266,220,82.71,2.66,10.8,4.06
+4,60,60,100.0,0.6,2.95,4.91

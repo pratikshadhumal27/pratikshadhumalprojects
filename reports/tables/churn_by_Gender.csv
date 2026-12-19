@@ -1,0 +1,3 @@
+Gender,customers,churned,churn_rate_%,share_of_customers_%,share_of_churners_%,risk_index
+Female,4543,1139,25.07,45.43,55.92,1.23
+Male,5457,898,16.46,54.57,44.08,0.81

@@ -1,0 +1,4 @@
+CreditBand,customers,churned,churn_rate_%,share_of_customers_%,share_of_churners_%,risk_index
+Low,2362,520,22.02,23.62,25.53,1.08
+Medium,5202,1022,19.65,52.02,50.17,0.96
+High,2436,495,20.32,24.36,24.3,1.0
