@@ -46,7 +46,7 @@ src/         cleaning and analysis code
 data/        processed data (raw file is not committed)
 notebooks/   step-by-step EDA
 reports/     charts and result tables
-docs/        research paper, executive summary, beginner guide
+docs/        research paper, executive summary
 tests/       automated checks
 ```
 
