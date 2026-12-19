@@ -53,7 +53,6 @@ tests/       automated checks
 ## Documents
 - [Research paper](docs/research_paper.md)
 - [Executive summary](docs/executive_summary.md)
-- [Beginner guide (Marathi)](docs/beginner_guide_marathi.md)
 
 ## Notes
 Surnames are removed from the processed data. The dataset states no currency. Results show associations, not causes.
